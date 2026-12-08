@@ -10,15 +10,15 @@
     {
       "id": "1",
       "label": "Figure 1",
-      "title": "OH radius and observed swaths",
-      "note": "The apex radius and profile draw together. The wings paint CGWaveS legs 8–10 and AWE orbit 08463.",
-      "src": "media/figure-1.mp4?v=5af0bdcd14ea",
-      "seconds": 17,
+      "title": "Apex OH transect and profile",
+      "note": "The dotted transect and OH profiles draw together by distance from the Hornbeck radar core. The lower swaths have separate playback.",
+      "src": "media/figure-1.mp4?v=419761be1240",
+      "seconds": 10,
       "frame": [
-        575,
-        648,
-        2016,
-        1738
+        1376,
+        1036,
+        596,
+        458
       ],
       "hotspots": [
         [
@@ -34,7 +34,17 @@
             1083,
             1517
           ]
-        ],
+        ]
+      ],
+      "hotspotLabels": [
+        "apex"
+      ]
+    },
+    {
+      "id": "1-swaths",
+      "label": "Figure 1 swaths",
+      "title": "CGWaveS and AWE swaths",
+      "hotspots": [
         [
           [
             1081,
@@ -63,7 +73,20 @@
             2383
           ]
         ]
-      ]
+      ],
+      "hotspotLabels": [
+        "airborne swath",
+        "AWE swath"
+      ],
+      "frame": [
+        575,
+        1518,
+        2016,
+        868
+      ],
+      "seconds": 17,
+      "src": "media/figure-1-swaths.mp4?v=b6cb7be5f0e2",
+      "note": "CGWaveS legs 8–10 and AWE orbit 08463 build on their respective observation clocks."
     },
     {
       "id": "2",
@@ -103,8 +126,8 @@
       "id": "3",
       "label": "Figure 3",
       "title": "GNSS crests south of Hornbeck",
-      "note": "The S-RAID maps advance to their printed times. The GPS traces and radial keogram use one cursor.",
-      "src": "media/figure-3.mp4?v=fbe3f7e58deb",
+      "note": "The GPS traces and S-RAID keogram fill together on one UTC clock. The four maps advance to their printed times.",
+      "src": "media/figure-3.mp4?v=2dc83ee979f3",
       "seconds": 18,
       "frame": [
         64,
@@ -137,8 +160,8 @@
       "id": "4",
       "label": "Figure 4",
       "title": "MAGIC Forest OH during the bank",
-      "note": "The 65–110 km OH column and synthetic camera view follow the bank. The 02:32 UTC radar and radial-profile inset are fixed references.",
-      "src": "media/figure-4.mp4?v=d6cd0aff2295",
+      "note": "The 65–110 km OH column and synthetic camera view follow the bank and end on the poster frame at 02:32:25 UTC.",
+      "src": "media/figure-4.mp4?v=dc8565fb8b68",
       "seconds": 14,
       "frame": [
         64,
@@ -171,8 +194,8 @@
       "id": "5",
       "label": "Figure 5",
       "title": "MAGIC Forest evolution",
-      "note": "The curved Mach section advances through all 306 saved states, 00:00–05:05 UTC. Marked frames interpolate zero-filled mesh patches. Heating below stays at 00:32:38 UTC.",
-      "src": "media/figure-5.mp4?v=45d11742f45d",
+      "note": "Mach number and latent heating advance together through 05:05 UTC. The heating clock sits between the slices. Marked Mach frames use display interpolation.",
+      "src": "media/figure-5.mp4?v=2b4f227736c9",
       "seconds": 22,
       "frame": [
         64,

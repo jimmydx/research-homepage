@@ -192,7 +192,7 @@ function runReader({ canvas, figures }) {
     for (const [index, polygon] of (figure.hotspots ?? [null]).entries()) {
       const target = document.createElement("button");
       const icon = document.createElement("span");
-      const part = figure.id === "1" && figure.hotspots ? ["apex", "airborne swath", "AWE swath"][index] : null;
+      const part = figure.hotspotLabels?.[index] ?? null;
       const label = `Play ${figure.label}: ${figure.title}${part ? `, ${part}` : ""}`;
       target.className = "poster-hotspot";
       target.type = "button";
