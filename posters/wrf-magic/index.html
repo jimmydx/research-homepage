@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Storm-driven waves in the upper atmosphere. Explore the interactive AGU 2026 poster.">
+  <meta property="og:title" content="WRF–MAGIC Forest | AGU 2026">
+  <meta property="og:image" content="https://jimmydx.github.io/research-homepage/posters/wrf-magic/media/poster-cover.webp">
+  <link rel="canonical" href="https://jimmydx.github.io/research-homepage/posters/wrf-magic/">
+  <title>WRF–MAGIC Forest | AGU 2026 Interactive Posters</title>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../posters.css">
+  <script type="module" src="../reader.js"></script>
+</head>
+<body class="poster-web forest">
+  <a class="skip-link" href="#main">Skip to poster</a>
+  <header class="poster-site-header poster-shell">
+    <a href="../../">Jaime Aguilar Guerrero</a>
+    <a href="../">Both posters</a>
+  </header>
+  <main class="poster-shell" id="main">
+    <div class="poster-heading">
+      <div>
+        <h1>WRF–MAGIC Forest</h1>
+        <p>Storm-driven waves in the upper atmosphere</p>
+      </div>
+      <p class="poster-program">AGU 2026 <span aria-hidden="true">·</span> SA51B-2392</p>
+    </div>
+    <section class="poster-reader" aria-label="Interactive WRF–MAGIC Forest poster">
+      <div class="poster-toolbar" data-toolbar hidden>
+        <div class="poster-choose">
+          <label class="poster-sr-only" for="figure-select">Choose a figure</label>
+          <select id="figure-select"><option value="">Choose a figure</option></select>
+          <button class="poster-action" id="play-figure" type="button" disabled>Play</button>
+        </div>
+        <div class="poster-view-controls" aria-label="View controls" role="group">
+          <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+          <button id="fit-poster" type="button" title="Fit the entire poster">Fit</button>
+          <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+          <button id="expand-poster" type="button" aria-pressed="false">Fullscreen</button>
+        </div>
+      </div>
+      <div class="poster-playback" id="playback" hidden>
+        <div class="poster-active">
+          <strong id="active-figure"></strong>
+          <p id="figure-note" hidden></p>
+        </div>
+        <div class="poster-transport" role="group" aria-label="Animation controls">
+          <button id="toggle-playback" type="button">Pause</button>
+          <input id="seek-video" type="range" min="0" max="1" step="0.02" value="0" aria-label="Animation position">
+          <span id="video-time" aria-hidden="true"></span>
+          <button id="stop-playback" type="button">Back to still</button>
+        </div>
+      </div>
+      <p class="poster-error" id="poster-error" role="alert" hidden></p>
+      <div class="poster-stage" id="poster-stage" role="region" aria-label="Poster canvas. Scroll or drag to pan when zoomed." tabindex="0">
+        <div class="poster-board">
+          <div class="poster-paper" id="poster-paper">
+            <img id="poster-art" src="media/poster-overview.webp" srcset="media/poster-overview.webp 1375w, media/poster-detail.webp 4536w" sizes="min(90vw, 850px)" width="4536" height="4752" alt="WRF–MAGIC Forest, AGU poster SA51B-2392, with the simulation, GNSS, and AWE comparisons." decoding="async" fetchpriority="high" draggable="false">
+          </div>
+        </div>
+      </div>
+      <span class="poster-sr-only" role="status" id="poster-status"></span>
+    </section>
+    <p class="poster-hint">Tap a figure to play it in place. Zoom in for detail, then swipe or drag to pan.</p>
+    <noscript><p class="poster-hint"><a href="media/poster-detail.webp">Open the high-resolution poster image</a>. Enable JavaScript for animations.</p></noscript>
+  </main>
+</body>
+</html>

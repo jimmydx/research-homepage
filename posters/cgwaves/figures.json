@@ -1,0 +1,272 @@
+{
+  "canvas": [
+    3168,
+    3168
+  ],
+  "imageWidth": 3168,
+  "imageHeight": 3168,
+  "overviewWidth": 1440,
+  "figures": [
+    {
+      "id": "1",
+      "label": "Figure 1",
+      "title": "OH radius and observed swaths",
+      "note": "The apex draws the radius and its profile. The wings paint CGWaveS Legs 8–10 and AWE orbit 08463.",
+      "src": "media/figure-1.mp4",
+      "seconds": 17,
+      "frame": [
+        575,
+        648,
+        2016,
+        1738
+      ],
+      "hotspots": [
+        [
+          [
+            1584,
+            652
+          ],
+          [
+            2078,
+            1517
+          ],
+          [
+            1083,
+            1517
+          ]
+        ],
+        [
+          [
+            1081,
+            1520
+          ],
+          [
+            1583,
+            2383
+          ],
+          [
+            577,
+            2383
+          ]
+        ],
+        [
+          [
+            2081,
+            1520
+          ],
+          [
+            2587,
+            2383
+          ],
+          [
+            1586,
+            2383
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "2",
+      "label": "Figure 2",
+      "title": "RF01 flight, weather, and 3D camera views",
+      "note": "The camera sequence spans 01:46:55–06:17:58 UTC. The weather archive spans 01:50:13–05:59:49 UTC.",
+      "src": "media/figure-2.mp4",
+      "seconds": 24,
+      "frame": [
+        64,
+        774,
+        1420,
+        420
+      ],
+      "hotspots": [
+        [
+          [
+            64,
+            774
+          ],
+          [
+            1484,
+            774
+          ],
+          [
+            1244,
+            1194
+          ],
+          [
+            64,
+            1194
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "3",
+      "label": "Figure 3",
+      "title": "GNSS crests south of Hornbeck",
+      "note": "",
+      "src": "media/figure-3.mp4",
+      "seconds": 18,
+      "frame": [
+        64,
+        1349,
+        1062,
+        346
+      ],
+      "hotspots": [
+        [
+          [
+            64,
+            1349
+          ],
+          [
+            1126,
+            1349
+          ],
+          [
+            926,
+            1695
+          ],
+          [
+            64,
+            1695
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "4",
+      "label": "Figure 4",
+      "title": "MAGIC Forest OH during the bank",
+      "note": "Playback uses the saved modeled OH layer at 79.5–94.5 km.",
+      "src": "media/figure-4.mp4",
+      "seconds": 14,
+      "frame": [
+        64,
+        1862,
+        812,
+        446
+      ],
+      "hotspots": [
+        [
+          [
+            64,
+            1862
+          ],
+          [
+            860,
+            1862
+          ],
+          [
+            604,
+            2308
+          ],
+          [
+            64,
+            2308
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "5",
+      "label": "Figure 5",
+      "title": "MAGIC Forest evolution",
+      "note": "The archived 3D OH playback spans 00:00–04:53 UTC.",
+      "src": "media/figure-5.mp4",
+      "seconds": 22,
+      "frame": [
+        64,
+        2455,
+        1036,
+        330
+      ],
+      "hotspots": null
+    },
+    {
+      "id": "7",
+      "label": "Figure 7",
+      "title": "CGWaveS crossing the AWE swath",
+      "note": "",
+      "src": "media/figure-7.mp4",
+      "seconds": 15,
+      "frame": [
+        1685,
+        774,
+        1420,
+        420
+      ],
+      "hotspots": [
+        [
+          [
+            1708,
+            774
+          ],
+          [
+            3104,
+            774
+          ],
+          [
+            3104,
+            1194
+          ],
+          [
+            1936,
+            1194
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "9",
+      "label": "Figure 9",
+      "title": "The four observed banks",
+      "note": "",
+      "src": "media/figure-9.mp4",
+      "seconds": 18,
+      "frame": [
+        2350,
+        1691,
+        754,
+        498
+      ],
+      "hotspots": [
+        [
+          [
+            2350,
+            1691
+          ],
+          [
+            3104,
+            1691
+          ],
+          [
+            3104,
+            1938
+          ],
+          [
+            2350,
+            1938
+          ]
+        ],
+        [
+          [
+            2501,
+            1959
+          ],
+          [
+            3104,
+            1959
+          ],
+          [
+            3104,
+            2189
+          ],
+          [
+            2501,
+            2189
+          ]
+        ]
+      ]
+    }
+  ]
+}

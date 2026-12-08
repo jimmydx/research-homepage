@@ -1,0 +1,95 @@
+{
+  "canvas": [
+    3024,
+    3168
+  ],
+  "imageWidth": 4536,
+  "imageHeight": 4752,
+  "overviewWidth": 1375,
+  "figures": [
+    {
+      "id": "1",
+      "label": "Figure 1",
+      "title": "3D simulation and synchronized slices",
+      "frame": [
+        59.7599983215332,
+        787.6799926757812,
+        1714.3199462890625,
+        812.5162353515625
+      ],
+      "seconds": 30.799999237060547,
+      "src": "media/figure-1.mp4",
+      "note": ""
+    },
+    {
+      "id": "2-3",
+      "label": "Figures 2–3",
+      "title": "Heating timeline and wave snapshots",
+      "frame": [
+        1873,
+        480,
+        1091,
+        1101.1962890625
+      ],
+      "seconds": 30,
+      "src": "media/figure-2-3.mp4",
+      "note": ""
+    },
+    {
+      "id": "4-5",
+      "label": "Figures 4–5",
+      "title": "GNSS crests, keograms, and fitted speeds",
+      "frame": [
+        59.9984130859375,
+        1840,
+        1220.0015869140625,
+        474.0214538574219
+      ],
+      "seconds": 18.0,
+      "src": "media/figure-4-5.mp4",
+      "note": ""
+    },
+    {
+      "id": "6",
+      "label": "Figure 6",
+      "title": "GNSS and MAGIC periods",
+      "frame": [
+        1316,
+        1840,
+        1648,
+        521.9830322265625
+      ],
+      "seconds": 20.0,
+      "src": "media/figure-6.mp4",
+      "note": ""
+    },
+    {
+      "id": "7",
+      "label": "Figure 7",
+      "title": "Neutral and plasma response at 250 km",
+      "frame": [
+        61.00000762939453,
+        2516,
+        1134,
+        400.015380859375
+      ],
+      "seconds": 13.333333333333334,
+      "src": "media/figure-7.mp4",
+      "note": ""
+    },
+    {
+      "id": "8",
+      "label": "Figure 8",
+      "title": "AWE and modeled OH radiance",
+      "frame": [
+        1230,
+        2516,
+        821,
+        362
+      ],
+      "seconds": 20,
+      "src": "media/figure-8.mp4",
+      "note": ""
+    }
+  ]
+}
