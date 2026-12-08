@@ -290,7 +290,7 @@ function runReader({ canvas, figures }) {
 }
 
 try {
-  const response = await fetch("figures.json");
+  const response = await fetch(document.body.dataset.figureManifest ?? "figures.json");
   if (!response.ok) throw new Error("Figure index unavailable");
   runReader(await response.json());
 } catch {
